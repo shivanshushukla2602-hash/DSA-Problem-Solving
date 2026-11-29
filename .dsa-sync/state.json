@@ -194,6 +194,11 @@
       "key": "codeforces:486A",
       "title": "Calculating Function",
       "date": "2026-11-29"
+    },
+    {
+      "key": "leetcode:169",
+      "title": "Majority Element",
+      "date": "2026-11-29"
     }
   ]
 }
