@@ -204,6 +204,11 @@
       "key": "codeforces:1328A",
       "title": "Divisibility Problem",
       "date": "2026-11-30"
+    },
+    {
+      "key": "leetcode:104",
+      "title": "Maximum Depth of Binary Tree",
+      "date": "2026-11-30"
     }
   ]
 }

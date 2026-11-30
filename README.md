@@ -46,4 +46,5 @@
 | 2026-11-29 | Codeforces | [486A. Calculating Function](Codeforces/Easy/486A-calculating-function) | Easy |
 | 2026-11-29 | LeetCode | [169. Majority Element](LeetCode/Easy/169-majority-element) | Easy |
 | 2026-11-30 | Codeforces | [1328A. Divisibility Problem](Codeforces/Easy/1328A-divisibility-problem) | Easy |
+| 2026-11-30 | LeetCode | [104. Maximum Depth of Binary Tree](LeetCode/Easy/104-maximum-depth-of-binary-tree) | Easy |
 <!-- DSA-INDEX-END -->
