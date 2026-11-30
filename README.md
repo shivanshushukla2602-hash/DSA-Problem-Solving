@@ -45,4 +45,5 @@
 | 2026-11-28 | LeetCode | [1207. Unique Number of Occurrences](LeetCode/Easy/1207-unique-number-of-occurrences) | Easy |
 | 2026-11-29 | Codeforces | [486A. Calculating Function](Codeforces/Easy/486A-calculating-function) | Easy |
 | 2026-11-29 | LeetCode | [169. Majority Element](LeetCode/Easy/169-majority-element) | Easy |
+| 2026-11-30 | Codeforces | [1328A. Divisibility Problem](Codeforces/Easy/1328A-divisibility-problem) | Easy |
 <!-- DSA-INDEX-END -->
