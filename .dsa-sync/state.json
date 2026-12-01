@@ -209,6 +209,11 @@
       "key": "leetcode:104",
       "title": "Maximum Depth of Binary Tree",
       "date": "2026-11-30"
+    },
+    {
+      "key": "codeforces:520A",
+      "title": "Pangram",
+      "date": "2026-12-01"
     }
   ]
 }
