@@ -224,6 +224,11 @@
       "key": "codeforces:469A",
       "title": "I Wanna Be the Guy",
       "date": "2026-12-03"
+    },
+    {
+      "key": "leetcode:94",
+      "title": "Binary Tree Inorder Traversal",
+      "date": "2026-12-03"
     }
   ]
 }
