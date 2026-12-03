@@ -49,4 +49,5 @@
 | 2026-11-30 | LeetCode | [104. Maximum Depth of Binary Tree](LeetCode/Easy/104-maximum-depth-of-binary-tree) | Easy |
 | 2026-12-01 | Codeforces | [520A. Pangram](Codeforces/Easy/520A-pangram) | Easy |
 | 2026-12-01 | LeetCode | [144. Binary Tree Preorder Traversal](LeetCode/Easy/144-binary-tree-preorder-traversal) | Easy |
+| 2026-12-03 | Codeforces | [469A. I Wanna Be the Guy](Codeforces/Easy/469A-i-wanna-be-the-guy) | Easy |
 <!-- DSA-INDEX-END -->
