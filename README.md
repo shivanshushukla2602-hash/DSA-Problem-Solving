@@ -52,4 +52,5 @@
 | 2026-12-03 | Codeforces | [469A. I Wanna Be the Guy](Codeforces/Easy/469A-i-wanna-be-the-guy) | Easy |
 | 2026-12-03 | LeetCode | [94. Binary Tree Inorder Traversal](LeetCode/Easy/94-binary-tree-inorder-traversal) | Easy |
 | 2026-12-04 | Codeforces | [144A. Arrival of the General](Codeforces/Easy/144A-arrival-of-the-general) | Easy |
+| 2026-12-04 | LeetCode | [102. Binary Tree Level Order Traversal](LeetCode/Medium/102-binary-tree-level-order-traversal) | Medium |
 <!-- DSA-INDEX-END -->

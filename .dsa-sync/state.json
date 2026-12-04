@@ -234,6 +234,11 @@
       "key": "codeforces:144A",
       "title": "Arrival of the General",
       "date": "2026-12-04"
+    },
+    {
+      "key": "leetcode:102",
+      "title": "Binary Tree Level Order Traversal",
+      "date": "2026-12-04"
     }
   ]
 }
