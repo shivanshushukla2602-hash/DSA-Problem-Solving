@@ -53,4 +53,5 @@
 | 2026-12-03 | LeetCode | [94. Binary Tree Inorder Traversal](LeetCode/Easy/94-binary-tree-inorder-traversal) | Easy |
 | 2026-12-04 | Codeforces | [144A. Arrival of the General](Codeforces/Easy/144A-arrival-of-the-general) | Easy |
 | 2026-12-04 | LeetCode | [102. Binary Tree Level Order Traversal](LeetCode/Medium/102-binary-tree-level-order-traversal) | Medium |
+| 2026-12-05 | Codeforces | [996A. Hit the Lottery](Codeforces/Easy/996A-hit-the-lottery) | Easy |
 <!-- DSA-INDEX-END -->
