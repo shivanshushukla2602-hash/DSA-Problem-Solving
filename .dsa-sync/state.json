@@ -244,6 +244,11 @@
       "key": "codeforces:996A",
       "title": "Hit the Lottery",
       "date": "2026-12-05"
+    },
+    {
+      "key": "leetcode:199",
+      "title": "Binary Tree Right Side View",
+      "date": "2026-12-05"
     }
   ]
 }
