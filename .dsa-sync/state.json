@@ -254,6 +254,11 @@
       "key": "codeforces:148A",
       "title": "Insomnia cure",
       "date": "2026-12-06"
+    },
+    {
+      "key": "leetcode:987",
+      "title": "Vertical Order Traversal of a Binary Tree",
+      "date": "2026-12-06"
     }
   ]
 }

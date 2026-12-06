@@ -56,4 +56,5 @@
 | 2026-12-05 | Codeforces | [996A. Hit the Lottery](Codeforces/Easy/996A-hit-the-lottery) | Easy |
 | 2026-12-05 | LeetCode | [199. Binary Tree Right Side View](LeetCode/Medium/199-binary-tree-right-side-view) | Medium |
 | 2026-12-06 | Codeforces | [148A. Insomnia cure](Codeforces/Easy/148A-insomnia-cure) | Easy |
+| 2026-12-06 | LeetCode | [987. Vertical Order Traversal of a Binary Tree](LeetCode/Hard/987-vertical-order-traversal-of-a-binary-tree) | Hard |
 <!-- DSA-INDEX-END -->
