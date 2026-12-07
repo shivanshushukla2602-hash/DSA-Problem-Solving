@@ -57,4 +57,5 @@
 | 2026-12-05 | LeetCode | [199. Binary Tree Right Side View](LeetCode/Medium/199-binary-tree-right-side-view) | Medium |
 | 2026-12-06 | Codeforces | [148A. Insomnia cure](Codeforces/Easy/148A-insomnia-cure) | Easy |
 | 2026-12-06 | LeetCode | [987. Vertical Order Traversal of a Binary Tree](LeetCode/Hard/987-vertical-order-traversal-of-a-binary-tree) | Hard |
+| 2026-12-07 | Codeforces | [785A. Anton and Polyhedrons](Codeforces/Easy/785A-anton-and-polyhedrons) | Easy |
 <!-- DSA-INDEX-END -->
