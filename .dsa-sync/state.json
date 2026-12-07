@@ -264,6 +264,11 @@
       "key": "codeforces:785A",
       "title": "Anton and Polyhedrons",
       "date": "2026-12-07"
+    },
+    {
+      "key": "leetcode:2236",
+      "title": "Root Equals Sum of Children",
+      "date": "2026-12-07"
     }
   ]
 }
