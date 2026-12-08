@@ -274,6 +274,11 @@
       "key": "codeforces:1742A",
       "title": "Sum",
       "date": "2026-12-08"
+    },
+    {
+      "key": "leetcode:701",
+      "title": "Insert into a Binary Search Tree",
+      "date": "2026-12-08"
     }
   ]
 }

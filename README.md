@@ -60,4 +60,5 @@
 | 2026-12-07 | Codeforces | [785A. Anton and Polyhedrons](Codeforces/Easy/785A-anton-and-polyhedrons) | Easy |
 | 2026-12-07 | LeetCode | [2236. Root Equals Sum of Children](LeetCode/Easy/2236-root-equals-sum-of-children) | Easy |
 | 2026-12-08 | Codeforces | [1742A. Sum](Codeforces/Easy/1742A-sum) | Easy |
+| 2026-12-08 | LeetCode | [701. Insert into a Binary Search Tree](LeetCode/Medium/701-insert-into-a-binary-search-tree) | Medium |
 <!-- DSA-INDEX-END -->
