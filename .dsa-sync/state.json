@@ -284,6 +284,11 @@
       "key": "codeforces:723A",
       "title": "The New Year: Meeting Friends",
       "date": "2026-12-09"
+    },
+    {
+      "key": "leetcode:669",
+      "title": "Trim a Binary Search Tree",
+      "date": "2026-12-09"
     }
   ]
 }

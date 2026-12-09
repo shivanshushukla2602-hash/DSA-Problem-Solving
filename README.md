@@ -62,4 +62,5 @@
 | 2026-12-08 | Codeforces | [1742A. Sum](Codeforces/Easy/1742A-sum) | Easy |
 | 2026-12-08 | LeetCode | [701. Insert into a Binary Search Tree](LeetCode/Medium/701-insert-into-a-binary-search-tree) | Medium |
 | 2026-12-09 | Codeforces | [723A. The New Year: Meeting Friends](Codeforces/Easy/723A-the-new-year-meeting-friends) | Easy |
+| 2026-12-09 | LeetCode | [669. Trim a Binary Search Tree](LeetCode/Medium/669-trim-a-binary-search-tree) | Medium |
 <!-- DSA-INDEX-END -->
