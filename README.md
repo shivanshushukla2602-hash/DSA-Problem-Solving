@@ -65,4 +65,5 @@
 | 2026-12-09 | LeetCode | [669. Trim a Binary Search Tree](LeetCode/Medium/669-trim-a-binary-search-tree) | Medium |
 | 2026-12-10 | Codeforces | [1703A. YES or YES?](Codeforces/Easy/1703A-yes-or-yes) | Easy |
 | 2026-12-10 | LeetCode | [235. Lowest Common Ancestor of a Binary Search Tree](LeetCode/Medium/235-lowest-common-ancestor-of-a-binary-search-tree) | Medium |
+| 2026-12-11 | Codeforces | [151A. Soft Drinking](Codeforces/Easy/151A-soft-drinking) | Easy |
 <!-- DSA-INDEX-END -->
