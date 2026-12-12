@@ -314,6 +314,11 @@
       "key": "codeforces:155A",
       "title": "I_love_\\%username\\%",
       "date": "2026-12-12"
+    },
+    {
+      "key": "leetcode:98",
+      "title": "Validate Binary Search Tree",
+      "date": "2026-12-12"
     }
   ]
 }
