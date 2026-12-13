@@ -324,6 +324,11 @@
       "key": "codeforces:750A",
       "title": "New Year and Hurry",
       "date": "2026-12-13"
+    },
+    {
+      "key": "leetcode:99",
+      "title": "Recover Binary Search Tree",
+      "date": "2026-12-13"
     }
   ]
 }
