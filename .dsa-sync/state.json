@@ -334,6 +334,11 @@
       "key": "codeforces:630A",
       "title": "Again Twenty Five!",
       "date": "2026-12-14"
+    },
+    {
+      "key": "leetcode:20",
+      "title": "Valid Parentheses",
+      "date": "2026-12-14"
     }
   ]
 }
