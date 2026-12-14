@@ -71,4 +71,5 @@
 | 2026-12-12 | LeetCode | [98. Validate Binary Search Tree](LeetCode/Medium/98-validate-binary-search-tree) | Medium |
 | 2026-12-13 | Codeforces | [750A. New Year and Hurry](Codeforces/Easy/750A-new-year-and-hurry) | Easy |
 | 2026-12-13 | LeetCode | [99. Recover Binary Search Tree](LeetCode/Medium/99-recover-binary-search-tree) | Medium |
+| 2026-12-14 | Codeforces | [630A. Again Twenty Five!](Codeforces/Easy/630A-again-twenty-five) | Easy |
 <!-- DSA-INDEX-END -->
