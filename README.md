@@ -73,4 +73,5 @@
 | 2026-12-13 | LeetCode | [99. Recover Binary Search Tree](LeetCode/Medium/99-recover-binary-search-tree) | Medium |
 | 2026-12-14 | Codeforces | [630A. Again Twenty Five!](Codeforces/Easy/630A-again-twenty-five) | Easy |
 | 2026-12-14 | LeetCode | [20. Valid Parentheses](LeetCode/Easy/20-valid-parentheses) | Easy |
+| 2026-12-16 | Codeforces | [732A. Buy a Shovel](Codeforces/Easy/732A-buy-a-shovel) | Easy |
 <!-- DSA-INDEX-END -->
