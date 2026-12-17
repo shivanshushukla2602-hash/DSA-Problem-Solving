@@ -75,4 +75,5 @@
 | 2026-12-14 | LeetCode | [20. Valid Parentheses](LeetCode/Easy/20-valid-parentheses) | Easy |
 | 2026-12-16 | Codeforces | [732A. Buy a Shovel](Codeforces/Easy/732A-buy-a-shovel) | Easy |
 | 2026-12-16 | LeetCode | [1047. Remove All Adjacent Duplicates In String](LeetCode/Easy/1047-remove-all-adjacent-duplicates-in-string) | Easy |
+| 2026-12-17 | Codeforces | [1669A. Division?](Codeforces/Easy/1669A-division) | Easy |
 <!-- DSA-INDEX-END -->
