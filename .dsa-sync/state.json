@@ -364,6 +364,11 @@
       "key": "codeforces:1676A",
       "title": "Lucky?",
       "date": "2026-12-18"
+    },
+    {
+      "key": "leetcode:155",
+      "title": "Min Stack",
+      "date": "2026-12-18"
     }
   ]
 }
