@@ -77,4 +77,5 @@
 | 2026-12-16 | LeetCode | [1047. Remove All Adjacent Duplicates In String](LeetCode/Easy/1047-remove-all-adjacent-duplicates-in-string) | Easy |
 | 2026-12-17 | Codeforces | [1669A. Division?](Codeforces/Easy/1669A-division) | Easy |
 | 2026-12-17 | LeetCode | [1209. Remove All Adjacent Duplicates in String II](LeetCode/Medium/1209-remove-all-adjacent-duplicates-in-string-ii) | Medium |
+| 2026-12-18 | Codeforces | [1676A. Lucky?](Codeforces/Easy/1676A-lucky) | Easy |
 <!-- DSA-INDEX-END -->
