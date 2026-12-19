@@ -374,6 +374,11 @@
       "key": "codeforces:1692A",
       "title": "Marathon",
       "date": "2026-12-19"
+    },
+    {
+      "key": "leetcode:150",
+      "title": "Evaluate Reverse Polish Notation",
+      "date": "2026-12-19"
     }
   ]
 }

@@ -80,4 +80,5 @@
 | 2026-12-18 | Codeforces | [1676A. Lucky?](Codeforces/Easy/1676A-lucky) | Easy |
 | 2026-12-18 | LeetCode | [155. Min Stack](LeetCode/Medium/155-min-stack) | Medium |
 | 2026-12-19 | Codeforces | [1692A. Marathon](Codeforces/Easy/1692A-marathon) | Easy |
+| 2026-12-19 | LeetCode | [150. Evaluate Reverse Polish Notation](LeetCode/Medium/150-evaluate-reverse-polish-notation) | Medium |
 <!-- DSA-INDEX-END -->
