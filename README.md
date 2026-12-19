@@ -79,4 +79,5 @@
 | 2026-12-17 | LeetCode | [1209. Remove All Adjacent Duplicates in String II](LeetCode/Medium/1209-remove-all-adjacent-duplicates-in-string-ii) | Medium |
 | 2026-12-18 | Codeforces | [1676A. Lucky?](Codeforces/Easy/1676A-lucky) | Easy |
 | 2026-12-18 | LeetCode | [155. Min Stack](LeetCode/Medium/155-min-stack) | Medium |
+| 2026-12-19 | Codeforces | [1692A. Marathon](Codeforces/Easy/1692A-marathon) | Easy |
 <!-- DSA-INDEX-END -->
