@@ -384,6 +384,11 @@
       "key": "codeforces:581A",
       "title": "Vasya the Hipster",
       "date": "2026-12-20"
+    },
+    {
+      "key": "leetcode:84",
+      "title": "Largest Rectangle in Histogram",
+      "date": "2026-12-20"
     }
   ]
 }
