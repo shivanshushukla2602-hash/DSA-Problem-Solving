@@ -83,4 +83,5 @@
 | 2026-12-19 | LeetCode | [150. Evaluate Reverse Polish Notation](LeetCode/Medium/150-evaluate-reverse-polish-notation) | Medium |
 | 2026-12-20 | Codeforces | [581A. Vasya the Hipster](Codeforces/Easy/581A-vasya-the-hipster) | Easy |
 | 2026-12-20 | LeetCode | [84. Largest Rectangle in Histogram](LeetCode/Hard/84-largest-rectangle-in-histogram) | Hard |
+| 2026-12-21 | Codeforces | [1807A. Plus or Minus](Codeforces/Easy/1807A-plus-or-minus) | Easy |
 <!-- DSA-INDEX-END -->
