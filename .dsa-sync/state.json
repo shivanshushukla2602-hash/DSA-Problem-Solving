@@ -394,6 +394,11 @@
       "key": "codeforces:1807A",
       "title": "Plus or Minus",
       "date": "2026-12-21"
+    },
+    {
+      "key": "leetcode:876",
+      "title": "Middle of the Linked List",
+      "date": "2026-12-21"
     }
   ]
 }
