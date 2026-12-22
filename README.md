@@ -85,4 +85,5 @@
 | 2026-12-20 | LeetCode | [84. Largest Rectangle in Histogram](LeetCode/Hard/84-largest-rectangle-in-histogram) | Hard |
 | 2026-12-21 | Codeforces | [1807A. Plus or Minus](Codeforces/Easy/1807A-plus-or-minus) | Easy |
 | 2026-12-21 | LeetCode | [876. Middle of the Linked List](LeetCode/Easy/876-middle-of-the-linked-list) | Easy |
+| 2026-12-22 | Codeforces | [1999A. A+B Again?](Codeforces/Easy/1999A-a-b-again) | Easy |
 <!-- DSA-INDEX-END -->
