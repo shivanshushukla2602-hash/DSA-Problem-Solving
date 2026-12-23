@@ -87,4 +87,5 @@
 | 2026-12-21 | LeetCode | [876. Middle of the Linked List](LeetCode/Easy/876-middle-of-the-linked-list) | Easy |
 | 2026-12-22 | Codeforces | [1999A. A+B Again?](Codeforces/Easy/1999A-a-b-again) | Easy |
 | 2026-12-22 | LeetCode | [206. Reverse Linked List](LeetCode/Easy/206-reverse-linked-list) | Easy |
+| 2026-12-23 | Codeforces | [1791A. Codeforces Checking](Codeforces/Easy/1791A-codeforces-checking) | Easy |
 <!-- DSA-INDEX-END -->
