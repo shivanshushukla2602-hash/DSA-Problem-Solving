@@ -414,6 +414,11 @@
       "key": "codeforces:1791A",
       "title": "Codeforces Checking",
       "date": "2026-12-23"
+    },
+    {
+      "key": "leetcode:234",
+      "title": "Palindrome Linked List",
+      "date": "2026-12-23"
     }
   ]
 }
