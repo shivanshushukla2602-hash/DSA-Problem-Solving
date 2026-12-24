@@ -90,4 +90,5 @@
 | 2026-12-23 | Codeforces | [1791A. Codeforces Checking](Codeforces/Easy/1791A-codeforces-checking) | Easy |
 | 2026-12-23 | LeetCode | [234. Palindrome Linked List](LeetCode/Easy/234-palindrome-linked-list) | Easy |
 | 2026-12-24 | Codeforces | [1760A. Medium Number](Codeforces/Easy/1760A-medium-number) | Easy |
+| 2026-12-24 | LeetCode | [203. Remove Linked List Elements](LeetCode/Easy/203-remove-linked-list-elements) | Easy |
 <!-- DSA-INDEX-END -->

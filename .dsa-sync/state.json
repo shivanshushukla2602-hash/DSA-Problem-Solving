@@ -424,6 +424,11 @@
       "key": "codeforces:1760A",
       "title": "Medium Number",
       "date": "2026-12-24"
+    },
+    {
+      "key": "leetcode:203",
+      "title": "Remove Linked List Elements",
+      "date": "2026-12-24"
     }
   ]
 }
