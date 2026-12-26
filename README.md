@@ -94,4 +94,5 @@
 | 2026-12-25 | Codeforces | [32B. Borze](Codeforces/Easy/32B-borze) | Easy |
 | 2026-12-25 | LeetCode | [83. Remove Duplicates from Sorted List](LeetCode/Easy/83-remove-duplicates-from-sorted-list) | Easy |
 | 2026-12-26 | Codeforces | [1915A. Odd One Out](Codeforces/Easy/1915A-odd-one-out) | Easy |
+| 2026-12-26 | LeetCode | [1700. Number of Students Unable to Eat Lunch](LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch) | Easy |
 <!-- DSA-INDEX-END -->

@@ -444,6 +444,11 @@
       "key": "codeforces:1915A",
       "title": "Odd One Out",
       "date": "2026-12-26"
+    },
+    {
+      "key": "leetcode:1700",
+      "title": "Number of Students Unable to Eat Lunch",
+      "date": "2026-12-26"
     }
   ]
 }
