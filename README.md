@@ -93,4 +93,5 @@
 | 2026-12-24 | LeetCode | [203. Remove Linked List Elements](LeetCode/Easy/203-remove-linked-list-elements) | Easy |
 | 2026-12-25 | Codeforces | [32B. Borze](Codeforces/Easy/32B-borze) | Easy |
 | 2026-12-25 | LeetCode | [83. Remove Duplicates from Sorted List](LeetCode/Easy/83-remove-duplicates-from-sorted-list) | Easy |
+| 2026-12-26 | Codeforces | [1915A. Odd One Out](Codeforces/Easy/1915A-odd-one-out) | Easy |
 <!-- DSA-INDEX-END -->

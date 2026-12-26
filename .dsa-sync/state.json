@@ -439,6 +439,11 @@
       "key": "leetcode:83",
       "title": "Remove Duplicates from Sorted List",
       "date": "2026-12-25"
+    },
+    {
+      "key": "codeforces:1915A",
+      "title": "Odd One Out",
+      "date": "2026-12-26"
     }
   ]
 }
