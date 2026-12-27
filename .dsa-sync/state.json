@@ -454,6 +454,11 @@
       "key": "codeforces:758A",
       "title": "Holiday Of Equality",
       "date": "2026-12-27"
+    },
+    {
+      "key": "leetcode:239",
+      "title": "Sliding Window Maximum",
+      "date": "2026-12-27"
     }
   ]
 }
