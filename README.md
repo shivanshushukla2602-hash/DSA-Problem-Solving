@@ -97,4 +97,5 @@
 | 2026-12-26 | LeetCode | [1700. Number of Students Unable to Eat Lunch](LeetCode/Easy/1700-number-of-students-unable-to-eat-lunch) | Easy |
 | 2026-12-27 | Codeforces | [758A. Holiday Of Equality](Codeforces/Easy/758A-holiday-of-equality) | Easy |
 | 2026-12-27 | LeetCode | [239. Sliding Window Maximum](LeetCode/Hard/239-sliding-window-maximum) | Hard |
+| 2026-12-28 | Codeforces | [1850A. To My Critics](Codeforces/Easy/1850A-to-my-critics) | Easy |
 <!-- DSA-INDEX-END -->
