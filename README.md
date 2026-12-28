@@ -98,4 +98,5 @@
 | 2026-12-27 | Codeforces | [758A. Holiday Of Equality](Codeforces/Easy/758A-holiday-of-equality) | Easy |
 | 2026-12-27 | LeetCode | [239. Sliding Window Maximum](LeetCode/Hard/239-sliding-window-maximum) | Hard |
 | 2026-12-28 | Codeforces | [1850A. To My Critics](Codeforces/Easy/1850A-to-my-critics) | Easy |
+| 2026-12-28 | LeetCode | [895. Maximum Frequency Stack](LeetCode/Hard/895-maximum-frequency-stack) | Hard |
 <!-- DSA-INDEX-END -->
