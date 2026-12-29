@@ -100,4 +100,5 @@
 | 2026-12-28 | Codeforces | [1850A. To My Critics](Codeforces/Easy/1850A-to-my-critics) | Easy |
 | 2026-12-28 | LeetCode | [895. Maximum Frequency Stack](LeetCode/Hard/895-maximum-frequency-stack) | Hard |
 | 2026-12-29 | Codeforces | [1901A. Line Trip](Codeforces/Easy/1901A-line-trip) | Easy |
+| 2026-12-29 | LeetCode | [85. Maximal Rectangle](LeetCode/Hard/85-maximal-rectangle) | Hard |
 <!-- DSA-INDEX-END -->

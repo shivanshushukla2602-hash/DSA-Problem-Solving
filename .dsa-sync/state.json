@@ -474,6 +474,11 @@
       "key": "codeforces:1901A",
       "title": "Line Trip",
       "date": "2026-12-29"
+    },
+    {
+      "key": "leetcode:85",
+      "title": "Maximal Rectangle",
+      "date": "2026-12-29"
     }
   ]
 }
