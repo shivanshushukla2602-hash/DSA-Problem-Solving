@@ -99,4 +99,5 @@
 | 2026-12-27 | LeetCode | [239. Sliding Window Maximum](LeetCode/Hard/239-sliding-window-maximum) | Hard |
 | 2026-12-28 | Codeforces | [1850A. To My Critics](Codeforces/Easy/1850A-to-my-critics) | Easy |
 | 2026-12-28 | LeetCode | [895. Maximum Frequency Stack](LeetCode/Hard/895-maximum-frequency-stack) | Hard |
+| 2026-12-29 | Codeforces | [1901A. Line Trip](Codeforces/Easy/1901A-line-trip) | Easy |
 <!-- DSA-INDEX-END -->
