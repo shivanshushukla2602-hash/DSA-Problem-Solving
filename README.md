@@ -101,4 +101,5 @@
 | 2026-12-28 | LeetCode | [895. Maximum Frequency Stack](LeetCode/Hard/895-maximum-frequency-stack) | Hard |
 | 2026-12-29 | Codeforces | [1901A. Line Trip](Codeforces/Easy/1901A-line-trip) | Easy |
 | 2026-12-29 | LeetCode | [85. Maximal Rectangle](LeetCode/Hard/85-maximal-rectangle) | Hard |
+| 2026-12-30 | Codeforces | [1560A. Dislike of Threes](Codeforces/Easy/1560A-dislike-of-threes) | Easy |
 <!-- DSA-INDEX-END -->
