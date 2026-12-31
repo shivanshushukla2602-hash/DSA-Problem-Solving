@@ -103,4 +103,5 @@
 | 2026-12-29 | LeetCode | [85. Maximal Rectangle](LeetCode/Hard/85-maximal-rectangle) | Hard |
 | 2026-12-30 | Codeforces | [1560A. Dislike of Threes](Codeforces/Easy/1560A-dislike-of-threes) | Easy |
 | 2026-12-30 | LeetCode | [221. Maximal Square](LeetCode/Medium/221-maximal-square) | Medium |
+| 2026-12-31 | Codeforces | [2009A. Minimize!](Codeforces/Easy/2009A-minimize) | Easy |
 <!-- DSA-INDEX-END -->
