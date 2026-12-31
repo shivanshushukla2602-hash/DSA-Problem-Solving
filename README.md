@@ -104,4 +104,5 @@
 | 2026-12-30 | Codeforces | [1560A. Dislike of Threes](Codeforces/Easy/1560A-dislike-of-threes) | Easy |
 | 2026-12-30 | LeetCode | [221. Maximal Square](LeetCode/Medium/221-maximal-square) | Medium |
 | 2026-12-31 | Codeforces | [2009A. Minimize!](Codeforces/Easy/2009A-minimize) | Easy |
+| 2026-12-31 | LeetCode | [1019. Next Greater Node In Linked List](LeetCode/Medium/1019-next-greater-node-in-linked-list) | Medium |
 <!-- DSA-INDEX-END -->
