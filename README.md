@@ -106,4 +106,5 @@
 | 2026-12-31 | Codeforces | [2009A. Minimize!](Codeforces/Easy/2009A-minimize) | Easy |
 | 2026-12-31 | LeetCode | [1019. Next Greater Node In Linked List](LeetCode/Medium/1019-next-greater-node-in-linked-list) | Medium |
 | 2027-01-01 | Codeforces | [96A. Football](Codeforces/Easy/96A-football) | Easy |
+| 2027-01-01 | LeetCode | [739. Daily Temperatures](LeetCode/Medium/739-daily-temperatures) | Medium |
 <!-- DSA-INDEX-END -->

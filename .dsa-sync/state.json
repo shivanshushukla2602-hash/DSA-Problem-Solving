@@ -504,6 +504,11 @@
       "key": "codeforces:96A",
       "title": "Football",
       "date": "2027-01-01"
+    },
+    {
+      "key": "leetcode:739",
+      "title": "Daily Temperatures",
+      "date": "2027-01-01"
     }
   ]
 }
