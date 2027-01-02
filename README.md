@@ -108,4 +108,5 @@
 | 2027-01-01 | Codeforces | [96A. Football](Codeforces/Easy/96A-football) | Easy |
 | 2027-01-01 | LeetCode | [739. Daily Temperatures](LeetCode/Medium/739-daily-temperatures) | Medium |
 | 2027-01-02 | Codeforces | [2218A. The 67th Integer Problem](Codeforces/Easy/2218A-the-67th-integer-problem) | Easy |
+| 2027-01-02 | LeetCode | [1544. Make The String Great](LeetCode/Easy/1544-make-the-string-great) | Easy |
 <!-- DSA-INDEX-END -->
