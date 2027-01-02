@@ -107,4 +107,5 @@
 | 2026-12-31 | LeetCode | [1019. Next Greater Node In Linked List](LeetCode/Medium/1019-next-greater-node-in-linked-list) | Medium |
 | 2027-01-01 | Codeforces | [96A. Football](Codeforces/Easy/96A-football) | Easy |
 | 2027-01-01 | LeetCode | [739. Daily Temperatures](LeetCode/Medium/739-daily-temperatures) | Medium |
+| 2027-01-02 | Codeforces | [2218A. The 67th Integer Problem](Codeforces/Easy/2218A-the-67th-integer-problem) | Easy |
 <!-- DSA-INDEX-END -->
